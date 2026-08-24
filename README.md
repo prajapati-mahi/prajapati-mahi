@@ -66,8 +66,8 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | 🛡️ **[ZeroTrace](https://github.com/prajapati-mahi/ZeroTrace)** | AI-Powered Plagiarism Detection Platform with advanced text analysis. | `React` `Node.js` `MongoDB` `NLP` |
+| 🏥 **[Healthcare Appointment App](https://github.com/prajapati-mahi/healthcare-appointment-system)** | Full-stack platform for booking consultations, managing schedules, and patient records. | `React` `Node.js` `Express` `MongoDB` |
 | 🎮 **[Sudoku Full-Stack](https://github.com/prajapati-mahi/sudoku)** | Dynamic puzzle generator featuring streaks, hints, multiplayer & leaderboards. | `React` `Node.js` `Socket.io` `MongoDB` |
-| 📊 **[FOSSEE Hybrid App](https://github.com/prajapati-mahi/fossee-hybrid-app)** | CSV data upload & visualization tool for web and desktop workflows. | `Python` `Data Visualization` |
 | 👗 **[Virtual Closet](https://github.com/prajapati-mahi/virtual-closet)** | Interactive digital wardrobe and outfit manager application. | `JavaScript` `Frontend` |
 
 ---
