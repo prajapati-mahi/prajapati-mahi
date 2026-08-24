@@ -80,13 +80,6 @@
   
   <br/><br/>
 
-  <!-- LeetCode Interactive Stats -->
-  <a href="https://leetcode.com/u/mahi_prajapati02/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/mahi_prajapati02?theme=nord&font=Fira%20Code&ext=activity" alt="Mahi's LeetCode Stats" width="65%" />
-  </a>
-
-  <br/><br/>
-
   <!-- GitHub Trophies -->
   <img src="https://github-profile-trophy.vercel.app/?username=prajapati-mahi&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" width="90%" />
 </div>
