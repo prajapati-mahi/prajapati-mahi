@@ -72,15 +72,23 @@
 
 ---
 
-### 📊 GitHub Activity & Stats
+### 📊 GitHub & Coding Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prajapati-mahi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mahi's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajapati-mahi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="45%" />
-</div>
+  <!-- GitHub Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prajapati-mahi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
+  
+  <br/><br/>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajapati-mahi&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="94%" />
+  <!-- LeetCode Interactive Stats -->
+  <a href="https://leetcode.com/u/mahi_prajapati02/" target="_blank">
+    <img src="https://leetcard.jacoblin.cool/mahi_prajapati02?theme=nord&font=Fira%20Code&ext=activity" alt="Mahi's LeetCode Stats" width="65%" />
+  </a>
+
+  <br/><br/>
+
+  <!-- GitHub Trophies -->
+  <img src="https://github-profile-trophy.vercel.app/?username=prajapati-mahi&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" width="90%" />
 </div>
 
 ---
